@@ -15,15 +15,15 @@ I write about system design, software architecture, and AI engineering, with my 
 
 ## Projects
 
-- **[nativo](https://soundlikenative.com)** is a language-learning app I'm building. It does LingQ-style assisted reading. You listen, read aloud, tap a word to see its meaning, and track how well you know it. It also gives AI feedback on your writing. It's private for now, since I'm building it to replace my own subscriptions first.
+- **[nativo](https://soundlikenative.com)** (private) is a LingQ-style language app. Listen, read aloud, look up words, and get AI feedback on your writing.
 - **[linkseek](https://linkseek.app)** is a bookmark manager for saving links and finding them fast. It has an MCP server so your AI agent can use it too.
 - **[veta](https://github.com/cmglezpdev/veta)** is a CLI that turns YouTube videos into clean, structured notes you can feed to an AI.
-- **[openwhispr-proxy](https://github.com/cmglezpdev/openwhispr-proxy)** is a local OpenAI-compatible proxy between OpenWhispr and Vercel AI Gateway. It forwards transcription and chat requests and tracks usage and cost.
-- **[openyap](https://github.com/cmglezpdev/openyap)** (in progress) is an open source dictation app for macOS that I'm building with Electron and React. You press a hotkey and speak, and it pastes the cleaned-up text at your cursor. It's in early development and isn't usable yet.
-- **[eta-harness](https://github.com/cmglezpdev/eta-harness)** (in progress) is a local coding-agent harness I'm building to learn how agents work inside. It has a Hono server running the Vercel AI SDK's agent loop and a React web UI. It's in early development and still rough.
-- **[dogear](https://github.com/cmglezpdev/dogear)** (in progress) is a local-first desktop reader for PDF and EPUB books, built with Electron and React. It keeps your place, and it has highlights, notes, freehand ink, a reading timer, and reading stats. It's in early development and still rough.
+- **[openwhispr-proxy](https://github.com/cmglezpdev/openwhispr-proxy)** is a local OpenAI-compatible proxy from OpenWhispr to Vercel AI Gateway that tracks usage and cost.
+- **[openyap](https://github.com/cmglezpdev/openyap)** (in progress) is an open source macOS dictation app. Press a hotkey, speak, and get clean text at your cursor.
+- **[eta-harness](https://github.com/cmglezpdev/eta-harness)** (in progress) is a coding-agent harness I'm building on the Vercel AI SDK to learn how agents work.
+- **[dogear](https://github.com/cmglezpdev/dogear)** (in progress) is a local-first PDF and EPUB reader with highlights, notes, freehand ink, and reading stats.
 - **[QR Generator](https://qr-generator.linkseek.app/)** is a free QR code generator with configurable styles. No account needed.
-- **[terraform-aws-lab](https://github.com/cmglezpdev/terraform-aws-lab)** is where I practice AWS and Terraform, with deployment tests, architecture diagrams, and notes on why I picked each service.
+- **[terraform-aws-lab](https://github.com/cmglezpdev/terraform-aws-lab)** is where I practice AWS and Terraform, with tests, diagrams, and notes on why I chose each service.
 
 ## Writing
 
