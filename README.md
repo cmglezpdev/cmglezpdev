@@ -15,15 +15,16 @@ I write about system design, software architecture, and AI engineering, with my 
 
 ## Projects
 
-- **[nativo](https://soundlikenative.com)** (private) is a LingQ-style language app. Listen, read aloud, look up words, and get AI feedback on your writing.
-- **[linkseek](https://linkseek.app)** is a bookmark manager for saving links and finding them fast. It has an MCP server so your AI agent can use it too.
-- **[veta](https://github.com/cmglezpdev/veta)** is a CLI that turns YouTube videos into clean, structured notes you can feed to an AI.
-- **[openwhispr-proxy](https://github.com/cmglezpdev/openwhispr-proxy)** is a local OpenAI-compatible proxy from OpenWhispr to Vercel AI Gateway that tracks usage and cost.
-- **[openyap](https://github.com/cmglezpdev/openyap)** (in progress) is an open source macOS dictation app. Press a hotkey, speak, and get clean text at your cursor.
-- **[eta-harness](https://github.com/cmglezpdev/eta-harness)** (in progress) is a coding-agent harness I'm building on the Vercel AI SDK to learn how agents work.
-- **[dogear](https://github.com/cmglezpdev/dogear)** (in progress) is a local-first PDF and EPUB reader with highlights, notes, freehand ink, and reading stats.
-- **[QR Generator](https://qr-generator.linkseek.app/)** is a free QR code generator with configurable styles. No account needed.
-- **[terraform-aws-lab](https://github.com/cmglezpdev/terraform-aws-lab)** is where I practice AWS and Terraform, with tests, diagrams, and notes on why I chose each service.
+- 🗣️ **[nativo](https://soundlikenative.com)** (private) is a LingQ-style language app. Listen, read aloud, look up words, and get AI feedback on your writing.
+- 🎙️ **[openyap](https://github.com/cmglezpdev/openyap)** (in progress) is an open source macOS dictation app. Press a hotkey, speak, and get clean text at your cursor.
+- 📖 **[dogear](https://github.com/cmglezpdev/dogear)** (in progress) is a local-first PDF and EPUB reader with highlights, notes, freehand ink, and reading stats.
+- ☕ **[caffeinate](https://caffeinate.cmglezp.dev)** is a menu bar app and CLI that keeps your computer awake while a build, a download, or any long task runs. Built with Rust and Tauri for macOS, Windows, and Linux.
+- 📺 **[veta](https://github.com/cmglezpdev/veta)** is a CLI that turns YouTube videos into clean, structured notes you can feed to an AI.
+- 🔀 **[openwhispr-proxy](https://github.com/cmglezpdev/openwhispr-proxy)** is a local OpenAI-compatible proxy from OpenWhispr to Vercel AI Gateway that tracks usage and cost.
+- 🔖 **[linkseek](https://linkseek.app)** is a bookmark manager for saving links and finding them fast. It has an MCP server so your AI agent can use it too.
+- 🤖 **[eta-harness](https://github.com/cmglezpdev/eta-harness)** (in progress) is a coding-agent harness I'm building on the Vercel AI SDK to learn how agents work.
+- ☁️ **[terraform-aws-lab](https://github.com/cmglezpdev/terraform-aws-lab)** is where I practice AWS and Terraform, with tests, diagrams, and notes on why I chose each service.
+- 🔳 **[QR Generator](https://qr-generator.linkseek.app/)** is a free QR code generator with configurable styles. No account needed.
 
 ## Writing
 
@@ -35,8 +36,8 @@ Contributions to projects I use daily:
 
 - **[openwhispr](https://github.com/OpenWhispr/openwhispr)**: [#1357](https://github.com/OpenWhispr/openwhispr/pull/1357) adds Vercel AI Gateway as a reasoning provider (closed)
 - **[openwhispr](https://github.com/OpenWhispr/openwhispr)**: [#3413](https://github.com/OpenWhispr/openwhispr/pull/3413) adds Vercel AI Gateway as a speech-to-text provider (open)
-- **[convex](https://github.com/convex/convex-backend)**: [#667](https://github.com/convex/convex-backend/pull/667) keeps pending environment variables when you paste them (open)
-- **[gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)**: [#2464](https://github.com/Gentleman-Programming/gentle-ai/pull/2464) keeps the TUI cursor position when you navigate back (open)
+- **[convex](https://github.com/convex/convex-backend)**: [#667](https://github.com/convex/convex-backend/pull/667) keeps pending environment variables when you paste them (merged)
+- **[gentle-ai](https://github.com/Gentleman-Programming/gentle-ai)**: [#2464](https://github.com/Gentleman-Programming/gentle-ai/pull/2464) keeps the TUI cursor position when you navigate back (closed)
 - **[supabase](https://github.com/supabase/supabase)**: [#35600](https://github.com/supabase/supabase/pull/35600) sets `security definer` in the `queue_embeddings` function (merged)
 - **[Gentleman.Dots](https://github.com/Gentleman-Programming/Gentleman.Dots)**: [#79](https://github.com/Gentleman-Programming/Gentleman.Dots/pull/79) and [#80](https://github.com/Gentleman-Programming/Gentleman.Dots/pull/80) replace deprecated Nushell commands (merged)
 - **[miduconf-website](https://github.com/midudev/miduconf-website)**: [#90](https://github.com/midudev/miduconf-website/pull/90) adds a NestJS flavour to the conference site (merged)
