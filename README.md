@@ -48,4 +48,4 @@ Contributions to projects I use daily:
 - CV: [cmglezp.dev/cv.pdf](https://cmglezp.dev/cv.pdf)
 - LinkedIn: [cmglezpdev](https://www.linkedin.com/in/cmglezpdev)
 - X / Twitter: [@cmglezpdev](https://twitter.com/cmglezpdev)
-- Email: [cmglezpdev@gmail.com](mailto:cmglezpdev@gmail.com)
+- Email: [carlos@cmglezp.dev](mailto:carlos@cmglezp.dev)
