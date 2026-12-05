@@ -16,7 +16,7 @@ I write about system design, software architecture, and AI engineering, with my 
 ## Projects
 
 - 🗣️ **[nativo](https://soundlikenative.com)** (private) is a LingQ-style language app. Listen, read aloud, look up words, and get AI feedback on your writing.
-- 🎙️ **[openyap](https://github.com/cmglezpdev/openyap)** (in progress) is an open source macOS dictation app. Press a hotkey, speak, and get clean text at your cursor.
+- 🎙️ **[openyap](https://openyap.cmglezp.dev)** (in progress) is an open source macOS dictation app. Press a hotkey, speak, and get clean text at your cursor.
 - 📖 **[dogear](https://github.com/cmglezpdev/dogear)** (in progress) is a local-first PDF and EPUB reader with highlights, notes, freehand ink, and reading stats.
 - ☕ **[caffeinate](https://caffeinate.cmglezp.dev)** is a menu bar app and CLI that keeps your computer awake while a build, a download, or any long task runs. Built with Rust and Tauri for macOS, Windows, and Linux.
 - 📺 **[veta](https://github.com/cmglezpdev/veta)** is a CLI that turns YouTube videos into clean, structured notes you can feed to an AI.
