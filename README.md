@@ -15,12 +15,12 @@ I write about system design, software architecture, and AI engineering, with my 
 
 ## Projects
 
-- 🗣️ **[nativo](https://soundlikenative.com)** (private) is a LingQ-style language app. Listen, read aloud, look up words, and get AI feedback on your writing.
-- 🎙️ **[openyap](https://openyap.cmglezp.dev)** is an open source macOS dictation app. Press a hotkey, speak, and get clean text at your cursor.
-- 📖 **[dogear](https://dogear.cmglezp.dev)** is a free, local-first PDF and EPUB reader for Mac with highlights, notes, freehand ink, and reading stats.
-- ☕ **[caffeinate](https://caffeinate.cmglezp.dev)** is a menu bar app and CLI that keeps your computer awake while a build, a download, or any long task runs. Built with Rust and Tauri for macOS, Windows, and Linux.
-- 📺 **[veta](https://veta.cmglezp.dev)** (beta) is a CLI that turns a YouTube video or playlist into a clean, chaptered Markdown transcript, with every paragraph linked to its timestamp. It also writes a prompt so your AI agent can turn it into study notes. [Source on GitHub](https://github.com/cmglezpdev/veta).
-- 🧩 **[refined-azdo](https://github.com/cmglezpdev/refined-azdo)** is a browser extension that adds many small improvements to Azure DevOps, in the spirit of Refined GitHub. It started with pull requests, and I'm extending it to the rest of the site.
+- 🗣️ **[nativo](https://soundlikenative.com)** is a LingQ-style language app. Listen, read aloud, look up words, and get AI feedback on your writing.
+- 🎙️ **[openyap](https://openyap.cmglezp.dev)** ([GitHub](https://github.com/cmglezpdev/openyap)) is an open source macOS dictation app. Press a hotkey, speak, and get clean text at your cursor.
+- 📖 **[dogear](https://dogear.cmglezp.dev)** ([GitHub](https://github.com/cmglezpdev/dogear)) is a free, local-first PDF and EPUB reader for Mac with highlights, notes, freehand ink, and reading stats.
+- ☕ **[caffeinate](https://caffeinate.cmglezp.dev)** ([GitHub](https://github.com/cmglezpdev/caffeinate)) is a menu bar app and CLI that keeps your computer awake while a build, a download, or any long task runs. Built with Rust and Tauri for macOS, Windows, and Linux.
+- 📺 **[veta](https://veta.cmglezp.dev)** ([GitHub](https://github.com/cmglezpdev/veta)) is a CLI that turns a YouTube video or playlist into a clean, chaptered Markdown transcript, with every paragraph linked to its timestamp. It also writes a prompt so your AI agent can turn it into study notes.
+- 🧩 **[refined-azdo](https://chromewebstore.google.com/detail/refined-azdo/jibefoecmllkdbgnmodladeepcpbjbfd)** ([GitHub](https://github.com/cmglezpdev/refined-azdo)) is a browser extension that adds many small improvements to Azure DevOps, in the spirit of Refined GitHub. It started with pull requests, and I'm extending it to the rest of the site.
 - 🧹 **[reclaim](https://github.com/cmglezpdev/reclaim)** (early development) is a macOS app that shows what fills the disk on a developer machine and cleans it safely: caches, build output, old Git worktrees from coding agents, and Docker data. Every cleanup goes through a plan you review first.
 - 🔀 **[openwhispr-proxy](https://github.com/cmglezpdev/openwhispr-proxy)** is a local OpenAI-compatible proxy from OpenWhispr to Vercel AI Gateway that tracks usage and cost.
 - 🔖 **[linkseek](https://linkseek.app)** is a bookmark manager for saving links and finding them fast. It has an MCP server so your AI agent can use it too.
